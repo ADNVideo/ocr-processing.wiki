@@ -4,5 +4,5 @@ This tool is developed for TV broadcast analysis under the **ADNVideo** project.
 
 ###OCR processing tools:
 - [Text detection and recognition](https://github.com/ADNVideo/ocr-processing/wiki/Text-detection-and-recognition) 
-- [Text tracking](https://github.com/ADNVideo/ocr-processing/wiki/Text-tracking)
+- [Text tracking](https://github.com/ADNVideo/ocr-processing/wiki/Text-boxes-tracking)
 - [Text filtering](https://github.com/ADNVideo/ocr-processing/wiki/Text-filtering)
